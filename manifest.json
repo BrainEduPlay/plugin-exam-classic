@@ -1,0 +1,8 @@
+{
+  "id": "exam-classic",
+  "label": "Egzamin maturalny",
+  "description": "Tekst źródłowy + pytania otwarte z samooceną.",
+  "icon": "FileText",
+  "defaultEnabled": true,
+  "repo": "https://github.com/BrainEduPlay/ep-BRAIN-QUEST/tree/main/src/plugins/exam-classic"
+}
